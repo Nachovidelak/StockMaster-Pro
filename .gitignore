@@ -1,0 +1,12 @@
+# Base de datos local (se autogenera al ejecutar el script)
+*.db
+sistema_negocio.db
+
+# Archivos temporales de Python
+__pycache__/
+*.py[cod]
+*$py.class
+
+# Entornos virtuales
+venv/
+ENV/

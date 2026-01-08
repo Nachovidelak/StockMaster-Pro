@@ -1,0 +1,31 @@
+# StockMaster-Pro: Sistema de Gestión de Inventario Escalable
+
+StockMaster-Pro es una solución de backend desarrollada en Python y SQLite diseñada para la gestión eficiente de inventarios masivos. El sistema destaca por su capacidad de **autoprogramación y escalabilidad automática**, ideal para entornos de pruebas y simulación de negocios reales.
+
+## 🚀 Características Principales
+
+* **Autogestión de Datos:** Al iniciar, el sistema detecta si la base de datos existe. Si es una instalación nueva, construye automáticamente el esquema relacional y puebla el inventario con **200 productos únicos** y categorizados.
+* **Arquitectura Escalable:** Diseñado bajo una estructura de base de datos relacional que permite manejar miles de registros sin degradación de rendimiento.
+* **Gestión de Stock Avanzada:** Incluye lógica para el reabastecimiento de existencias y validación de inventario en tiempo real durante procesos de venta.
+* **Persistencia Robusta:** Utiliza SQLite con integridad referencial activa (`Foreign Keys`) para garantizar que los datos se mantengan consistentes.
+
+## 🛠️ Tecnologías Utilizadas
+
+* **Lenguaje:** Python 3.x
+* **Base de Datos:** SQLite3
+* **Lógica de Datos:** Generación de datos sintéticos mediante algoritmos aleatorios para pruebas de carga.
+
+## 📂 Estructura del Proyecto
+
+* `stockmaster.py`: El núcleo del sistema (Lógica de negocio, base de datos y UI de consola).
+* `.gitignore`: Configuración para mantener el repositorio limpio de archivos temporales.
+
+## 💻 Instrucciones de Ejecución
+
+1.  Clona este repositorio.
+2.  Asegúrate de tener Python instalado.
+3.  Ejecuta el programa:
+    ```bash
+    python stockmaster.py
+    ```
+4.  El sistema creará el entorno de datos automáticamente en el primer inicio.
